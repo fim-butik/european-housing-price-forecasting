@@ -1,0 +1,6 @@
+numpy>=1.26,<2
+statsmodels>=0.14,<0.15
+xgboost>=2,<4
+tensorflow>=2.16,<2.19
+matplotlib>=3.8,<4
+
